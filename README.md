@@ -110,6 +110,20 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ---
 
+---
+
+#### [OursMeme](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills)
+> Permissionless perpetual DEX and token launchpad skills and remote MCP servers on BNB Chain, supporting 0-Fee Mode (0% open/close and stop-out fees), 0.02% OI-balanced Low-Fee Mode, and 24/7 Pyth-priced BTC, ETH, and Gold perpetual markets.
+
+**Modules / Capabilities:**
+- `Perpetual Trading` — BTC, ETH, and 24/7 Gold perps on BNB Chain with live Pyth oracle fills and 0-Fee or Low-Fee execution
+- `Market Creation & Token Import` — launch custom perpetual markets or attach a branded perp market to an existing BSC token without contract migration
+- `Binance Agentic Wallet (BAW)` — dedicated 50-tool MCP channel (`https://devapi.ours.meme/api/baw/mcp`) with bounded session permissions and whitelist checks
+- `Core MCP Server` — 48-tool remote MCP (`https://devapi.ours.meme/api/mcp`) and `ours-mcp` bridge for quotes, positions, LP vaults, and fee analytics
+
+**Access:** AI Skills (`npx skills add muranwirebaugh-cmyk/oursmeme-agent-skills`) · Remote MCP · REST API  
+**Works with:** Claude Code, Cursor, Codex CLI, OpenClaw, Binance Agentic Wallet
+
 ### Bridges & Cross-chain
 
 #### [deBridge](https://github.com/debridge-finance/debridge-mcp)
