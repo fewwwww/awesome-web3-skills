@@ -181,6 +181,20 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ---
 
+#### [Blockscout MCP Server & Agent Skills](https://github.com/blockscout/agent-skills)
+> Official Blockscout MCP server and agent skills for onchain data analysis and app building across 100+ EVM chains.
+
+**Modules / Capabilities:**
+- `Address & Tokens` — balances, token holdings, NFTs, ENS resolution
+- `Transactions` — transaction details, history, and token transfers
+- `Smart Contracts` — verified source code, ABIs, and read-only contract calls
+- `blockscout-analysis` — skill for multichain data analysis
+- `web3-dev` — skill for building apps, scripts, and bots on the Blockscout API
+
+**Access:** [MCP (official)](https://mcp.blockscout.com/mcp) · AI Skills · REST API · [setup guide](https://dev.blockscout.com/agents)
+
+---
+
 ### Security & Risk
 
 #### [SlowMist MistTrack MCP](https://github.com/slowmist/MistTrackMCP)
