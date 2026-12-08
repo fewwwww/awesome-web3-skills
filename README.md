@@ -181,6 +181,19 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ---
 
+#### [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)
+> MIT-licensed hosted keyless docs MCP and Ed25519 spend MCP/REST API for autonomous crypto agent real-world payments.
+
+**Modules / Capabilities:**
+- `Virtual Cards` — issue and top up USDT-funded virtual Visa/Mastercard cards (Apple Pay/Google Pay)
+- `Travel eSIM` — purchase and activate data eSIMs across 150+ countries
+- `Gift Cards` — programmatic catalog of ~20,000 digital gift cards and vouchers
+- `KYT Screening` — on-chain address risk checks prior to payout
+
+**Access:** MCP (official, MIT) · REST API (OpenAPI 3.0.3)
+
+---
+
 ### Security & Risk
 
 #### [SlowMist MistTrack MCP](https://github.com/slowmist/MistTrackMCP)
