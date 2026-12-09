@@ -140,6 +140,14 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ### MCP Servers & On-Chain Data
 
+#### [OLEG x402 Audit Tools](https://x402.fored.id/)
+> Remote x402 v2.18 Base USDC MCP server (`https://x402.fored.id/mcp`) — 89 machine-paid API tools and 173 MCP tools with zero API keys ($0.001–$0.10 USDC on Base).
+
+**Modules / Capabilities:**
+- `Web3 & Smart-Contract Security` — EVM wallet risk, Solidity reentrancy/UUPS/ERC-4626/oracle audits, ERC-20 & Solana token rug-checks, EIP-712 permit phishing
+- `On-Chain & DeFi Oracles` — EVM/Solana gas & priority fee oracles, DeFi TVL & liquidity, ABI calldata decoding
+- `DevSecOps & x402/MCP Audits` — DNS/TLS/X.509, HTTP security headers, OpenAPI 3.x linting, MCP tool-schema poisoning & x402 facilitator conformance
+
 #### [CoinGecko MCP](https://docs.coingecko.com/docs/mcp-server)
 > Official CoinGecko MCP server — comprehensive crypto market data across 200+ blockchains and 8M+ tokens.
 
