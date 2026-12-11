@@ -200,6 +200,20 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ---
 
+### [x402-audit-api](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md)
+> Deterministic static security auditor for AI agents: JSON/ABI/GitHub-repo audits and deep ABI/repo prompt-injection & secret scanning, pay-per-call in USDC on Base.
+
+**Modules / Capabilities:**
+- `Static JSON/ABI Audit` — metadata and pattern checks for JSON payloads, ABIs and GitHub repo metadata ($0.01)
+- `Deep Security Scan` — ABI + repo prompt-injection, install-script, dynamic-exec and secret-exfiltration detection ($0.10)
+- `Address Risk` — token security checks (honeypot, taxes, proxy, ownership) ($0.02)
+- `Solana Token Audit` — mint/freeze authorities, liquidity and volume ($0.05)
+- `Market Pulse` — 24h change, volatility and spread snapshot ($0.01)
+
+**Access:** HTTP x402 (USDC, Base mainnet) · no API keys or signup
+
+---
+
 ## CeFi Skills
 
 ### [Binance Skills Hub](https://github.com/binance/binance-skills-hub)
