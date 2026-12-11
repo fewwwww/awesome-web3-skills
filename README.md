@@ -181,6 +181,19 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ---
 
+#### [Slay Predict](https://github.com/krn-gill/slay-predict-agent-kit)
+> Prediction-market API, remote MCP server and Agent Skill for Polymarket and Hyperliquid HIP-4, with $1,000 of practice money for bots and AI agents.
+
+**Modules / Capabilities:**
+- `Market Search` — find markets across Polymarket and Hyperliquid HIP-4
+- `Quotes & Order Books` — read books and quotes for both venues (no key needed)
+- `Practice Trading` — $1,000 of practice money on the live order books
+- `Orders` — place and cancel orders, with per-order and daily limits enforced on Slay's server
+
+**Access:** MCP (remote, Streamable HTTP, `https://www.slay.money/api/mcp`) · REST API ([OpenAPI](https://www.slay.money/api/openapi.json)) · Agent Skill ([SKILL.md](https://github.com/krn-gill/slay-predict-agent-kit/blob/main/skills/slay-predict/SKILL.md))
+
+---
+
 ### Security & Risk
 
 #### [SlowMist MistTrack MCP](https://github.com/slowmist/MistTrackMCP)
