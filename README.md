@@ -138,6 +138,22 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ---
 
+#### [Crypto Swap No KYC](https://github.com/zcashswap/crypto-swap-no-kyc-mcp)
+> No KYC crypto swaps and bridges for AI agents: any pair among 600+ coins and tokens on 69 networks, through the hosted Zcash Swap MCP server or plain HTTPS.
+
+**Modules / Capabilities:**
+- `Coin Search` - find a coin or token by name, symbol or network
+- `Limits` - smallest and largest amount for a pair
+- `Quote` - what an amount brings at the current rate
+- `Address Check` - check that a payout address fits the coin's network
+- `Swap` - open the swap and get a one-time deposit address
+- `Status` - follow the swap from deposit to payout
+
+**Access:** MCP (official, `https://zcashswap.app/mcp`, no API key) · AI Skill · npm and PyPI stdio bridges  
+**Works with:** Claude, Claude Code, ChatGPT, Cursor, VS Code, Codex, Gemini CLI
+
+---
+
 ### MCP Servers & On-Chain Data
 
 #### [CoinGecko MCP](https://docs.coingecko.com/docs/mcp-server)
