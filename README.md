@@ -181,7 +181,7 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ---
 
-#### [Slay Predict](https://github.com/krn-gill/slay-predict-agent-kit)
+#### [Slay Money](https://github.com/krn-gill/slay-predict-agent-kit)
 > Prediction-market API, remote MCP server and Agent Skill for Polymarket and Hyperliquid HIP-4, with $1,000 of practice money for bots and AI agents.
 
 **Modules / Capabilities:**
