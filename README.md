@@ -181,6 +181,18 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ---
 
+#### [Holosol SuperRPC & FTL Composer](https://github.com/staccDOTsol/holosol-adapters)
+> Zero-API-key multi-chain JSON-RPC (Solana + 13 EVM chains) and 78-endpoint Solana DeFi composer paid per call via x402 USDC.
+
+**Modules / Capabilities:**
+- `Multi-Chain RPC` : Solana and 13 EVM chains (`https://holosol.xyz/mcp`, Official MCP Registry `xyz.holosol/superrpc`)
+- `FTL Solana DeFi Composer` : 78 live x402 endpoints for LP zap-in/out, rebalancing, atomic swaps, pool analytics, and token safety (`https://ftl.holosol.xyz/mcp`, Official MCP Registry `xyz.holosol/ftl-composer`)
+- `Zero-Key x402 Adapters` : Autonomous per-call USDC micropayment adapters for MCP, LangChain, CrewAI, Vercel AI SDK, and OpenAI Agents SDK
+
+**Access:** Streamable HTTP MCP · REST / OpenAPI · x402
+
+---
+
 ### Security & Risk
 
 #### [SlowMist MistTrack MCP](https://github.com/slowmist/MistTrackMCP)
