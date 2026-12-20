@@ -108,6 +108,17 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 **Access:** REST API
 
+#### [XSwap](https://github.com/sagteam-dev/xswap)
+> Non-custodial, no-account, no-KYC crypto swap and crypto bridge agent skill, remote MCP server (`https://xswap.to/mcp`), and REST API across 575+ currencies (crypto swap by MCP & crypto swap by API).
+
+**Modules / Capabilities:**
+- `search_currencies` — Search 575+ supported cryptocurrencies and networks
+- `get_quote` — Live fixed or floating swap and cross-chain bridge quotes
+- `create_swap` & `get_swap_status` — Execute and track non-custodial crypto swaps and bridges
+- `create_payment_link` & `get_payment_link` — Create and monitor multi-currency crypto payment links
+
+**Access:** AI Skill (`npx skills add sagteam-dev/xswap`), Remote MCP (`https://xswap.to/mcp`), REST API (`https://xswap.to/api/v1/`)
+
 ---
 
 ### Bridges & Cross-chain
