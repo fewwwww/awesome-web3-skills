@@ -110,6 +110,19 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ---
 
+#### [Fomo Trading: MemeCoin Hunter](https://github.com/ilovecrypt0/fomo-trading-memecoin-hunter)
+> Agent skill that screens the clans of the Fomo trading app for small tokens several members of a big clan hold, then asks the user about each one: buy, watch or skip.
+
+**Modules / Capabilities:**
+- `Clan screen` — reads clan rankings and clan holdings on Fomo web in the user's own signed-in browser
+- `Filters` — clan size, members holding, market cap, combined PnL and position, all adjustable
+- `Watchlist` — keeps readings per token and notes what changed between checks
+- `No execution` — the agent never places orders; the user presses Buy on Fomo
+
+**Access:** AI Skill (Claude Code, Codex CLI, Gemini CLI, Cursor) with a browser tool
+
+---
+
 ### Bridges & Cross-chain
 
 #### [deBridge](https://github.com/debridge-finance/debridge-mcp)
