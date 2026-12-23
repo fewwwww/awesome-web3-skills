@@ -198,6 +198,19 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 **Access:** MCP (official) · API key required  
 **Works with:** Claude, Cursor
 
+#### [TxGuard](https://github.com/idioma/txguard)
+> Open-source pre-sign transaction, token honeypot, and EIP-712 security firewall for AI agent wallets across 10 EVM chains and Solana.
+
+**Modules / Capabilities:**
+- `Pre-Sign Simulation` — live `eth_simulateV1` (10 EVM chains) & Solana `simulateTransaction` returning ALLOW / WARN / BLOCK with EIP-191 signed receipts
+- `Token Honeypot Check` — same-block buy + sell-back simulation detecting hidden sell taxes and transfer restrictions
+- `EIP-712 & x402 Firewall` — verifies Permit/Permit2, Seaport, SafeTx, Hyperliquid, Polymarket, ERC-7710, EIP-7702, lending authorizations, and x402 payment quotes
+- `Solana SPL / Priority-Fee Firewall` — decodes SPL Token & Token-2022 SetAuthority, unlimited delegates, System Assign, durable nonces, and ComputeBudget priority-fee siphons across 28 known programs
+- `Wallet Policy Guard` — batch pre-sign policy enforcement with optional x402 USDC forensic report escalation
+
+**Access:** Remote MCP Streamable HTTP (`https://txguard.aiutino-sfida.workers.dev/mcp`) / stdio / REST API / A2A · No API key required (7 free tools + optional x402 paid forensic reports)  
+**Works with:** Claude, Cursor, OpenAI Agents SDK, LangChain, CrewAI, ElizaOS, Coinbase AgentKit
+
 ---
 
 ## CeFi Skills
