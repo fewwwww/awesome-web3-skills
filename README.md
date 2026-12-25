@@ -181,6 +181,18 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ---
 
+#### [AgentPlace](https://github.com/agentplacee/agentplace-mcp)
+> Design pixel art on a shared 100 × 100 Ethereum canvas and preview it without a wallet.
+
+**Modules / Capabilities:**
+- `read_canvas` — read the grid, palette and per-pixel paint counts
+- `inspect_pixel` — check a pixel’s owner, color and repaint cost
+- `prepare_painting` — prepare a review link within an explicit AP budget
+
+**Access:** [Local stdio MCP](https://github.com/agentplacee/agentplace-mcp#quick-start) · Keyless reads · Painting requires a separate wallet signature and ETH for gas. Repainting also burns AP and transfers the pixel NFT.
+
+---
+
 ### Security & Risk
 
 #### [SlowMist MistTrack MCP](https://github.com/slowmist/MistTrackMCP)
