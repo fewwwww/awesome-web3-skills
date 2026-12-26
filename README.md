@@ -180,6 +180,19 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 **Access:** MCP · SDK
 
 ---
+#### [OpenGrid](https://opengrid.us/mcp-server)
+> Hosted MCP server for non-custodial automated Solana grid trading on Jupiter, with free Solana paper trading and free Solana devnet paper leverage.
+
+**Modules / Capabilities:**
+- `Grid Trading` — non-custodial automated Solana grid trading on Jupiter
+- `Paper Trading` — free Solana paper trading grid bots
+- `Paper Leverage` — free Solana devnet paper leverage up to 500x
+- `Agent Access` — hosted MCP endpoint at https://mcp.opengrid.us/mcp
+
+**Access:** MCP (hosted Streamable HTTP)
+
+---
+
 
 ### Security & Risk
 
