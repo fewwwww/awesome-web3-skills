@@ -181,6 +181,18 @@ Inspired by [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-h
 
 ---
 
+#### [R7Lab MCP & Agent Skills](https://github.com/R7lab/r7lab-mcp-actors)
+> Zero-signup read-only Web3 & market-intelligence MCP server (20 tools) with a zero-dependency Python CLI/stdio bridge and installable Agent Skills (`npx skills add R7lab/r7lab-mcp-actors`).
+
+**Modules / Capabilities:**
+- `Token & Wallet Safety` — pre-trade Base/Solana/EVM token verdicts and multi-chain wallet audits (`token_verdict`, `wallet_audit`)
+- `DeFi & Market Data` — DeFiLlama 18,900+ yield pools, DexScreener momentum, gas oracle across 6 EVM chains + Solana, stablecoin peg health & Fear/Greed macro
+- `Identity & Prediction Markets` — `.eth` / reverse `0x` / `.sol` resolver, Kalshi/Polymarket/Manifold spreads & Korea Kimchi Premium + perp funding
+
+**Access:** Streamable HTTP MCP (`https://r7ai.xyz/mcp`, 15 free calls/hr) · Python stdio CLI (`v1.8.0`) · Agent Skills · x402 REST (`$0.01–$0.02` USDC)
+
+---
+
 ### Security & Risk
 
 #### [SlowMist MistTrack MCP](https://github.com/slowmist/MistTrackMCP)
